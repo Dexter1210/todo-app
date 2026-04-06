@@ -1,0 +1,140 @@
+.profile-root {
+  min-height: 100vh;
+  background: var(--bg);
+  background-image:
+    radial-gradient(ellipse 50% 40% at 80% 90%, rgba(200, 240, 78, 0.05) 0%, transparent 60%);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.back-btn {
+  align-self: flex-start;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 32px;
+  padding: 4px 0;
+  transition: color 0.15s;
+}
+.back-btn:hover { color: var(--accent); }
+
+.profile-card {
+  width: 100%;
+  max-width: 480px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+.profile-card h2 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 26px;
+  letter-spacing: -0.02em;
+}
+
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.profile-msg {
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+}
+.profile-msg.success {
+  background: rgba(78, 240, 154, 0.1);
+  border: 1px solid rgba(78, 240, 154, 0.3);
+  color: var(--success);
+}
+.profile-msg.error {
+  background: rgba(240, 78, 110, 0.1);
+  border: 1px solid rgba(240, 78, 110, 0.3);
+  color: var(--danger);
+}
+
+.save-btn {
+  background: var(--accent);
+  color: #000;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 11px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.15s, opacity 0.15s;
+  margin-top: 4px;
+}
+.save-btn:hover { background: var(--accent-dim); }
+.save-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.danger-zone {
+  border-top: 1px solid var(--border);
+  padding-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.danger-zone h3 {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--danger);
+}
+
+.delete-btn {
+  background: rgba(240, 78, 110, 0.1);
+  border: 1px solid rgba(240, 78, 110, 0.3);
+  color: var(--danger);
+  border-radius: var(--radius-sm);
+  padding: 9px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s;
+  align-self: flex-start;
+}
+.delete-btn:hover {
+  background: rgba(240, 78, 110, 0.2);
+  border-color: var(--danger);
+}
+
+.confirm-delete p {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+.confirm-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+.cancel-btn {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  border-radius: var(--radius-sm);
+  padding: 9px 18px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.cancel-btn:hover { color: var(--text); border-color: var(--text-muted); }
+
+.profile-loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 15px;
+}
